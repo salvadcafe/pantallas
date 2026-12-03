@@ -9,7 +9,7 @@
         },
         {
             "type": "video",
-            "src": "assets/videos/Salvad_pizzas_agotadas.mp4"
+            "src": "assets/videos/video_promo_inicial_pizza.mp4"
         },
         {
             "type": "video",
@@ -17,7 +17,15 @@
         },
         {
             "type": "video",
+            "src": "assets/videos/video_promo_inicial_pizza.mp4"
+        },
+        {
+            "type": "video",
             "src": "assets/videos/sodaItalianaFR.mp4"
+        },
+        {
+            "type": "video",
+            "src": "assets/videos/video_promo_inicial_pizza.mp4"
         },
         {
             "type": "video",
@@ -25,7 +33,15 @@
         },
         {
             "type": "video",
+            "src": "assets/videos/video_promo_inicial_pizza.mp4"
+        },
+        {
+            "type": "video",
             "src": "assets/videos/Nevados.mp4"
+        },
+        {
+            "type": "video",
+            "src": "assets/videos/video_promo_inicial_pizza.mp4"
         }
     ]
 }
